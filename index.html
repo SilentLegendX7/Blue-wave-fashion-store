@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BlueWave | Fashion Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a href="#home" class="logo">BLUEWAVE<span>.</span></a>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#shop">Shop</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button id="cartBtn">Bag (<span id="count">0</span>)</button>
+</header>
+
+<section class="hero" id="home">
+  <div>
+    <p>NEW COLLECTION 2026</p>
+    <h1>Style That<br><span>Defines You.</span></h1>
+    <p>Discover modern fashion and everyday essentials.</p>
+    <a href="#shop" class="btn">SHOP NOW →</a>
+  </div>
+  <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=800" alt="Fashion collection">
+</section>
+
+<section id="shop">
+  <h2>Our Collection</h2>
+  <p class="subtitle">Find your perfect style.</p>
+  <div class="filters">
+    <button onclick="filterProducts('All')">All</button>
+    <button onclick="filterProducts('Men')">Men</button>
+    <button onclick="filterProducts('Women')">Women</button>
+    <button onclick="filterProducts('Accessories')">Accessories</button>
+  </div>
+  <div class="products" id="products"></div>
+</section>
+
+<section id="about">
+  <h2>About BlueWave</h2>
+  <p>We believe fashion should be comfortable, stylish and affordable.
+  Discover your style with BlueWave.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <form id="contactForm">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" required></textarea>
+    <button class="btn">Send Message</button>
+  </form>
+  <p id="message"></p>
+</section>
+
+<footer>
+  <h2>BLUEWAVE.</h2>
+  <p>© 2026 BlueWave Fashion Store. All rights reserved.</p>
+</footer>
+
+<div class="cart" id="cart">
+  <button onclick="closeCart()" class="close">✕</button>
+  <h2>Your Shopping Bag</h2>
+  <div id="cartItems"></div>
+  <h3>Total: ₹<span id="total">0</span></h3>
+  <button class="btn" onclick="checkout()">Checkout</button>
+  <p id="checkoutMessage"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
